@@ -10,7 +10,7 @@
 
 ```bash
 # 1. Clone the repository
-git clone <your-fork-url>
+git clone https://github.com/oguz-y/shopeasy-tests.git
 cd shopeasy-tests
 
 # 2. Compile and run all tests
